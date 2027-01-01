@@ -1,9 +1,9 @@
-package org.lich.restful.employee.v1.controller;
+package org.lich.mc.employee.v1.controller;
 
 import jakarta.validation.Valid;
-import org.lich.restful.employee.v1.model.CreateEmployeeRequest;
-import org.lich.restful.employee.v1.model.Employee;
-import org.lich.restful.employee.v1.service.EmployeeService;
+import org.lich.mc.employee.v1.model.Employee;
+import org.lich.mc.employee.v1.model.CreateEmployeeRequest;
+import org.lich.mc.employee.v1.service.EmployeeService;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 import java.util.List;
