@@ -24,7 +24,7 @@ Key Implementations :
 Loki Data source :
 <div align="center">
   <img src="pics/drilleddown-Logs-from-loki.jpg" width="95%" alt="bg" />
-</div>
+</div>  
 
 Tempo Data source :
 <div align="center">

@@ -1,7 +1,6 @@
-package org.lich.restful.employee.v1.repo;
+package org.lich.mc.employee.v1.repo;
 
-import org.lich.restful.employee.v1.model.Employee;
-import org.lich.restful.employee.v1.repo.EmployeeRepository;
+import org.lich.mc.employee.v1.model.Employee;
 import org.springframework.stereotype.Repository;
 
 import java.util.Comparator;
